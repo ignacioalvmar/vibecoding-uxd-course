@@ -1,0 +1,160 @@
+id,kind,module,module_name,unit,unit_title,pathway,asset,title,basis,status,phase,phase_name
+u1-1-episode,unit,M1,1 Foundations of GenAI,1.1,From AI to GenAI,Watch,Episode,From AI to GenAI,"2026 deck, 42 slides. No class recording listed",To create,1,"1 Open course, Modules 1 and 2"
+u1-1-page,unit,M1,1 Foundations of GenAI,1.1,From AI to GenAI,Explore,Page,From AI to GenAI,Module 1 prototype page holds all four parts. Split into units,Adapt,1,"1 Open course, Modules 1 and 2"
+u1-1-checks,unit,M1,1 Foundations of GenAI,1.1,From AI to GenAI,Explore,Check questions,From AI to GenAI,Prototype has a 7-question quiz. Split per unit,Adapt,1,"1 Open course, Modules 1 and 2"
+u1-1-mastery,unit,M1,1 Foundations of GenAI,1.1,From AI to GenAI,Master,Mastery bank,From AI to GenAI,Write about 25 questions per unit,To create,2,"2 Master, Modules 1 and 2"
+u1-2-episode,unit,M1,1 Foundations of GenAI,1.2,Transformers and diffusion,Watch,Episode,Transformers and diffusion,"2026 deck, 42 slides. No class recording listed",To create,1,"1 Open course, Modules 1 and 2"
+u1-2-page,unit,M1,1 Foundations of GenAI,1.2,Transformers and diffusion,Explore,Page,Transformers and diffusion,Module 1 prototype page holds all four parts. Split into units,Adapt,1,"1 Open course, Modules 1 and 2"
+u1-2-checks,unit,M1,1 Foundations of GenAI,1.2,Transformers and diffusion,Explore,Check questions,Transformers and diffusion,Prototype has a 7-question quiz. Split per unit,Adapt,1,"1 Open course, Modules 1 and 2"
+u1-2-mastery,unit,M1,1 Foundations of GenAI,1.2,Transformers and diffusion,Master,Mastery bank,Transformers and diffusion,Write about 25 questions per unit,To create,2,"2 Master, Modules 1 and 2"
+u1-3-episode,unit,M1,1 Foundations of GenAI,1.3,How an LLM is built,Watch,Episode,How an LLM is built,"2026 deck, 42 slides. No class recording listed",To create,1,"1 Open course, Modules 1 and 2"
+u1-3-page,unit,M1,1 Foundations of GenAI,1.3,How an LLM is built,Explore,Page,How an LLM is built,Module 1 prototype page holds all four parts. Split into units,Adapt,1,"1 Open course, Modules 1 and 2"
+u1-3-checks,unit,M1,1 Foundations of GenAI,1.3,How an LLM is built,Explore,Check questions,How an LLM is built,Prototype has a 7-question quiz. Split per unit,Adapt,1,"1 Open course, Modules 1 and 2"
+u1-3-mastery,unit,M1,1 Foundations of GenAI,1.3,How an LLM is built,Master,Mastery bank,How an LLM is built,Write about 25 questions per unit,To create,2,"2 Master, Modules 1 and 2"
+u1-4-episode,unit,M1,1 Foundations of GenAI,1.4,Hallucinations,Watch,Episode,Hallucinations,"2026 deck, 42 slides. No class recording listed",To create,1,"1 Open course, Modules 1 and 2"
+u1-4-page,unit,M1,1 Foundations of GenAI,1.4,Hallucinations,Explore,Page,Hallucinations,Module 1 prototype page holds all four parts. Split into units,Adapt,1,"1 Open course, Modules 1 and 2"
+u1-4-checks,unit,M1,1 Foundations of GenAI,1.4,Hallucinations,Explore,Check questions,Hallucinations,Prototype has a 7-question quiz. Split per unit,Adapt,1,"1 Open course, Modules 1 and 2"
+u1-4-mastery,unit,M1,1 Foundations of GenAI,1.4,Hallucinations,Master,Mastery bank,Hallucinations,Write about 25 questions per unit,To create,2,"2 Master, Modules 1 and 2"
+u2-1-episode,unit,M2,2 Prompt engineering,2.1,TACO: anatomy of a prompt,Watch,Episode,TACO: anatomy of a prompt,"2026 deck, 57 slides. Both class sessions are recorded",Adapt,1,"1 Open course, Modules 1 and 2"
+u2-1-page,unit,M2,2 Prompt engineering,2.1,TACO: anatomy of a prompt,Explore,Page,TACO: anatomy of a prompt,From the 2026 deck,To create,1,"1 Open course, Modules 1 and 2"
+u2-1-checks,unit,M2,2 Prompt engineering,2.1,TACO: anatomy of a prompt,Explore,Check questions,TACO: anatomy of a prompt,Write 1 to 3 questions per unit,To create,1,"1 Open course, Modules 1 and 2"
+u2-1-mastery,unit,M2,2 Prompt engineering,2.1,TACO: anatomy of a prompt,Master,Mastery bank,TACO: anatomy of a prompt,Write about 25 questions per unit,To create,2,"2 Master, Modules 1 and 2"
+u2-2-episode,unit,M2,2 Prompt engineering,2.2,Shots and iteration,Watch,Episode,Shots and iteration,"2026 deck, 57 slides. Both class sessions are recorded",Adapt,1,"1 Open course, Modules 1 and 2"
+u2-2-page,unit,M2,2 Prompt engineering,2.2,Shots and iteration,Explore,Page,Shots and iteration,From the 2026 deck,To create,1,"1 Open course, Modules 1 and 2"
+u2-2-checks,unit,M2,2 Prompt engineering,2.2,Shots and iteration,Explore,Check questions,Shots and iteration,Write 1 to 3 questions per unit,To create,1,"1 Open course, Modules 1 and 2"
+u2-2-mastery,unit,M2,2 Prompt engineering,2.2,Shots and iteration,Master,Mastery bank,Shots and iteration,Write about 25 questions per unit,To create,2,"2 Master, Modules 1 and 2"
+u2-3-episode,unit,M2,2 Prompt engineering,2.3,Reasoning techniques,Watch,Episode,Reasoning techniques,"2026 deck, 57 slides. Both class sessions are recorded",Adapt,1,"1 Open course, Modules 1 and 2"
+u2-3-page,unit,M2,2 Prompt engineering,2.3,Reasoning techniques,Explore,Page,Reasoning techniques,From the 2026 deck,To create,1,"1 Open course, Modules 1 and 2"
+u2-3-checks,unit,M2,2 Prompt engineering,2.3,Reasoning techniques,Explore,Check questions,Reasoning techniques,Write 1 to 3 questions per unit,To create,1,"1 Open course, Modules 1 and 2"
+u2-3-mastery,unit,M2,2 Prompt engineering,2.3,Reasoning techniques,Master,Mastery bank,Reasoning techniques,Write about 25 questions per unit,To create,2,"2 Master, Modules 1 and 2"
+u2-4-episode,unit,M2,2 Prompt engineering,2.4,Meta and system prompting,Watch,Episode,Meta and system prompting,"2026 deck, 57 slides. Both class sessions are recorded",Adapt,1,"1 Open course, Modules 1 and 2"
+u2-4-page,unit,M2,2 Prompt engineering,2.4,Meta and system prompting,Explore,Page,Meta and system prompting,From the 2026 deck,To create,1,"1 Open course, Modules 1 and 2"
+u2-4-checks,unit,M2,2 Prompt engineering,2.4,Meta and system prompting,Explore,Check questions,Meta and system prompting,Write 1 to 3 questions per unit,To create,1,"1 Open course, Modules 1 and 2"
+u2-4-mastery,unit,M2,2 Prompt engineering,2.4,Meta and system prompting,Master,Mastery bank,Meta and system prompting,Write about 25 questions per unit,To create,2,"2 Master, Modules 1 and 2"
+u3-1-episode,unit,M3,3 GenAI for UX,3.1,Where AI fits in the UX process,Watch,Episode,Where AI fits in the UX process,"2026 deck, 51 slides. Class recording exists",Adapt,3,"3 Modules 3 and 4, sprint"
+u3-1-page,unit,M3,3 GenAI for UX,3.1,Where AI fits in the UX process,Explore,Page,Where AI fits in the UX process,From the 2026 deck and lecture notes,To create,3,"3 Modules 3 and 4, sprint"
+u3-1-checks,unit,M3,3 GenAI for UX,3.1,Where AI fits in the UX process,Explore,Check questions,Where AI fits in the UX process,Write 1 to 3 questions per unit,To create,3,"3 Modules 3 and 4, sprint"
+u3-1-mastery,unit,M3,3 GenAI for UX,3.1,Where AI fits in the UX process,Master,Mastery bank,Where AI fits in the UX process,Write about 25 questions per unit,To create,3,"3 Modules 3 and 4, sprint"
+u3-2-episode,unit,M3,3 GenAI for UX,3.2,AI for user research,Watch,Episode,AI for user research,"2026 deck, 51 slides. Class recording exists",Adapt,3,"3 Modules 3 and 4, sprint"
+u3-2-page,unit,M3,3 GenAI for UX,3.2,AI for user research,Explore,Page,AI for user research,From the 2026 deck and lecture notes,To create,3,"3 Modules 3 and 4, sprint"
+u3-2-checks,unit,M3,3 GenAI for UX,3.2,AI for user research,Explore,Check questions,AI for user research,Write 1 to 3 questions per unit,To create,3,"3 Modules 3 and 4, sprint"
+u3-2-mastery,unit,M3,3 GenAI for UX,3.2,AI for user research,Master,Mastery bank,AI for user research,Write about 25 questions per unit,To create,3,"3 Modules 3 and 4, sprint"
+u3-3-episode,unit,M3,3 GenAI for UX,3.3,AI for data analysis,Watch,Episode,AI for data analysis,"2026 deck, 51 slides. Class recording exists",Adapt,3,"3 Modules 3 and 4, sprint"
+u3-3-page,unit,M3,3 GenAI for UX,3.3,AI for data analysis,Explore,Page,AI for data analysis,From the 2026 deck and lecture notes,To create,3,"3 Modules 3 and 4, sprint"
+u3-3-checks,unit,M3,3 GenAI for UX,3.3,AI for data analysis,Explore,Check questions,AI for data analysis,Write 1 to 3 questions per unit,To create,3,"3 Modules 3 and 4, sprint"
+u3-3-mastery,unit,M3,3 GenAI for UX,3.3,AI for data analysis,Master,Mastery bank,AI for data analysis,Write about 25 questions per unit,To create,3,"3 Modules 3 and 4, sprint"
+u3-4-episode,unit,M3,3 GenAI for UX,3.4,AI for ideation,Watch,Episode,AI for ideation,"2026 deck, 51 slides. Class recording exists",Adapt,3,"3 Modules 3 and 4, sprint"
+u3-4-page,unit,M3,3 GenAI for UX,3.4,AI for ideation,Explore,Page,AI for ideation,From the 2026 deck and lecture notes,To create,3,"3 Modules 3 and 4, sprint"
+u3-4-checks,unit,M3,3 GenAI for UX,3.4,AI for ideation,Explore,Check questions,AI for ideation,Write 1 to 3 questions per unit,To create,3,"3 Modules 3 and 4, sprint"
+u3-4-mastery,unit,M3,3 GenAI for UX,3.4,AI for ideation,Master,Mastery bank,AI for ideation,Write about 25 questions per unit,To create,3,"3 Modules 3 and 4, sprint"
+u3-5-episode,unit,M3,3 GenAI for UX,3.5,AI for prototyping,Watch,Episode,AI for prototyping,"2026 deck, 51 slides. Class recording exists",Adapt,3,"3 Modules 3 and 4, sprint"
+u3-5-page,unit,M3,3 GenAI for UX,3.5,AI for prototyping,Explore,Page,AI for prototyping,From the 2026 deck and lecture notes,To create,3,"3 Modules 3 and 4, sprint"
+u3-5-checks,unit,M3,3 GenAI for UX,3.5,AI for prototyping,Explore,Check questions,AI for prototyping,Write 1 to 3 questions per unit,To create,3,"3 Modules 3 and 4, sprint"
+u3-5-mastery,unit,M3,3 GenAI for UX,3.5,AI for prototyping,Master,Mastery bank,AI for prototyping,Write about 25 questions per unit,To create,3,"3 Modules 3 and 4, sprint"
+u3-6-episode,unit,M3,3 GenAI for UX,3.6,How design work changes,Watch,Episode,How design work changes,"2026 deck, 51 slides. Class recording exists",Adapt,3,"3 Modules 3 and 4, sprint"
+u3-6-page,unit,M3,3 GenAI for UX,3.6,How design work changes,Explore,Page,How design work changes,From the 2026 deck and lecture notes,To create,3,"3 Modules 3 and 4, sprint"
+u3-6-checks,unit,M3,3 GenAI for UX,3.6,How design work changes,Explore,Check questions,How design work changes,Write 1 to 3 questions per unit,To create,3,"3 Modules 3 and 4, sprint"
+u3-6-mastery,unit,M3,3 GenAI for UX,3.6,How design work changes,Master,Mastery bank,How design work changes,Write about 25 questions per unit,To create,3,"3 Modules 3 and 4, sprint"
+u4-1-episode,unit,M4,4 Vibe coding,4.1,Core skills and the PRD,Watch,Episode,Core skills and the PRD,"2026 deck, 98 slides. Both class sessions are recorded",Adapt,3,"3 Modules 3 and 4, sprint"
+u4-1-page,unit,M4,4 Vibe coding,4.1,Core skills and the PRD,Explore,Page,Core skills and the PRD,From the 2026 deck,To create,3,"3 Modules 3 and 4, sprint"
+u4-1-checks,unit,M4,4 Vibe coding,4.1,Core skills and the PRD,Explore,Check questions,Core skills and the PRD,Write 1 to 3 questions per unit,To create,3,"3 Modules 3 and 4, sprint"
+u4-1-mastery,unit,M4,4 Vibe coding,4.1,Core skills and the PRD,Master,Mastery bank,Core skills and the PRD,Write about 25 questions per unit,To create,3,"3 Modules 3 and 4, sprint"
+u4-2-episode,unit,M4,4 Vibe coding,4.2,One feature at a time,Watch,Episode,One feature at a time,"2026 deck, 98 slides. Both class sessions are recorded",Adapt,3,"3 Modules 3 and 4, sprint"
+u4-2-page,unit,M4,4 Vibe coding,4.2,One feature at a time,Explore,Page,One feature at a time,From the 2026 deck,To create,3,"3 Modules 3 and 4, sprint"
+u4-2-checks,unit,M4,4 Vibe coding,4.2,One feature at a time,Explore,Check questions,One feature at a time,Write 1 to 3 questions per unit,To create,3,"3 Modules 3 and 4, sprint"
+u4-2-mastery,unit,M4,4 Vibe coding,4.2,One feature at a time,Master,Mastery bank,One feature at a time,Write about 25 questions per unit,To create,3,"3 Modules 3 and 4, sprint"
+u4-3-episode,unit,M4,4 Vibe coding,4.3,Checkpoints with Git,Watch,Episode,Checkpoints with Git,"2026 deck, 98 slides. Both class sessions are recorded",Adapt,3,"3 Modules 3 and 4, sprint"
+u4-3-page,unit,M4,4 Vibe coding,4.3,Checkpoints with Git,Explore,Page,Checkpoints with Git,From the 2026 deck,To create,3,"3 Modules 3 and 4, sprint"
+u4-3-checks,unit,M4,4 Vibe coding,4.3,Checkpoints with Git,Explore,Check questions,Checkpoints with Git,Write 1 to 3 questions per unit,To create,3,"3 Modules 3 and 4, sprint"
+u4-3-mastery,unit,M4,4 Vibe coding,4.3,Checkpoints with Git,Master,Mastery bank,Checkpoints with Git,Write about 25 questions per unit,To create,3,"3 Modules 3 and 4, sprint"
+u4-4-episode,unit,M4,4 Vibe coding,4.4,Context and project files,Watch,Episode,Context and project files,"2026 deck, 98 slides. Both class sessions are recorded",Adapt,3,"3 Modules 3 and 4, sprint"
+u4-4-page,unit,M4,4 Vibe coding,4.4,Context and project files,Explore,Page,Context and project files,From the 2026 deck,To create,3,"3 Modules 3 and 4, sprint"
+u4-4-checks,unit,M4,4 Vibe coding,4.4,Context and project files,Explore,Check questions,Context and project files,Write 1 to 3 questions per unit,To create,3,"3 Modules 3 and 4, sprint"
+u4-4-mastery,unit,M4,4 Vibe coding,4.4,Context and project files,Master,Mastery bank,Context and project files,Write about 25 questions per unit,To create,3,"3 Modules 3 and 4, sprint"
+u4-5-episode,unit,M4,4 Vibe coding,4.5,Browser builders,Watch,Episode,Browser builders,"2026 deck, 98 slides. Both class sessions are recorded",Adapt,3,"3 Modules 3 and 4, sprint"
+u4-5-page,unit,M4,4 Vibe coding,4.5,Browser builders,Explore,Page,Browser builders,From the 2026 deck,To create,3,"3 Modules 3 and 4, sprint"
+u4-5-checks,unit,M4,4 Vibe coding,4.5,Browser builders,Explore,Check questions,Browser builders,Write 1 to 3 questions per unit,To create,3,"3 Modules 3 and 4, sprint"
+u4-5-mastery,unit,M4,4 Vibe coding,4.5,Browser builders,Master,Mastery bank,Browser builders,Write about 25 questions per unit,To create,3,"3 Modules 3 and 4, sprint"
+u4-6-episode,unit,M4,4 Vibe coding,4.6,IDEs and coding agents,Watch,Episode,IDEs and coding agents,"2026 deck, 98 slides. Both class sessions are recorded",Adapt,3,"3 Modules 3 and 4, sprint"
+u4-6-page,unit,M4,4 Vibe coding,4.6,IDEs and coding agents,Explore,Page,IDEs and coding agents,From the 2026 deck,To create,3,"3 Modules 3 and 4, sprint"
+u4-6-checks,unit,M4,4 Vibe coding,4.6,IDEs and coding agents,Explore,Check questions,IDEs and coding agents,Write 1 to 3 questions per unit,To create,3,"3 Modules 3 and 4, sprint"
+u4-6-mastery,unit,M4,4 Vibe coding,4.6,IDEs and coding agents,Master,Mastery bank,IDEs and coding agents,Write about 25 questions per unit,To create,3,"3 Modules 3 and 4, sprint"
+us-1-episode,unit,S,4.5 Sprint,S.1,The 3-hour sprint,Watch,Episode,The 3-hour sprint,"Hackathon deck, 19 slides, and guide. WS25/26 headers",To create,3,"3 Modules 3 and 4, sprint"
+us-1-page,unit,S,4.5 Sprint,S.1,The 3-hour sprint,Explore,Page,The 3-hour sprint,From the Hackathon Guide,To create,3,"3 Modules 3 and 4, sprint"
+u5-1-episode,unit,M5,5 AI agents,5.1,Anatomy of an agent,Watch,Episode,Anatomy of an agent,"Deck v5, 78 slides. No class recording listed",To create,4,4 Module 5 and capstone
+u5-1-page,unit,M5,5 AI agents,5.1,Anatomy of an agent,Explore,Page,Anatomy of an agent,From deck v5 and lecture notes,To create,4,4 Module 5 and capstone
+u5-1-checks,unit,M5,5 AI agents,5.1,Anatomy of an agent,Explore,Check questions,Anatomy of an agent,Write 1 to 3 questions per unit,To create,4,4 Module 5 and capstone
+u5-1-mastery,unit,M5,5 AI agents,5.1,Anatomy of an agent,Master,Mastery bank,Anatomy of an agent,Write about 25 questions per unit,To create,4,4 Module 5 and capstone
+u5-2-episode,unit,M5,5 AI agents,5.2,Reading a trace,Watch,Episode,Reading a trace,"Deck v5, 78 slides. No class recording listed",To create,4,4 Module 5 and capstone
+u5-2-page,unit,M5,5 AI agents,5.2,Reading a trace,Explore,Page,Reading a trace,From deck v5 and lecture notes,To create,4,4 Module 5 and capstone
+u5-2-checks,unit,M5,5 AI agents,5.2,Reading a trace,Explore,Check questions,Reading a trace,Write 1 to 3 questions per unit,To create,4,4 Module 5 and capstone
+u5-2-mastery,unit,M5,5 AI agents,5.2,Reading a trace,Master,Mastery bank,Reading a trace,Write about 25 questions per unit,To create,4,4 Module 5 and capstone
+u5-3-episode,unit,M5,5 AI agents,5.3,"Tools, MCP and skills",Watch,Episode,"Tools, MCP and skills","Deck v5, 78 slides. No class recording listed",To create,4,4 Module 5 and capstone
+u5-3-page,unit,M5,5 AI agents,5.3,"Tools, MCP and skills",Explore,Page,"Tools, MCP and skills",From deck v5 and lecture notes,To create,4,4 Module 5 and capstone
+u5-3-checks,unit,M5,5 AI agents,5.3,"Tools, MCP and skills",Explore,Check questions,"Tools, MCP and skills",Write 1 to 3 questions per unit,To create,4,4 Module 5 and capstone
+u5-3-mastery,unit,M5,5 AI agents,5.3,"Tools, MCP and skills",Master,Mastery bank,"Tools, MCP and skills",Write about 25 questions per unit,To create,4,4 Module 5 and capstone
+u5-4-episode,unit,M5,5 AI agents,5.4,Verification patterns,Watch,Episode,Verification patterns,"Deck v5, 78 slides. No class recording listed",To create,4,4 Module 5 and capstone
+u5-4-page,unit,M5,5 AI agents,5.4,Verification patterns,Explore,Page,Verification patterns,From deck v5 and lecture notes,To create,4,4 Module 5 and capstone
+u5-4-checks,unit,M5,5 AI agents,5.4,Verification patterns,Explore,Check questions,Verification patterns,Write 1 to 3 questions per unit,To create,4,4 Module 5 and capstone
+u5-4-mastery,unit,M5,5 AI agents,5.4,Verification patterns,Master,Mastery bank,Verification patterns,Write about 25 questions per unit,To create,4,4 Module 5 and capstone
+u5-5-episode,unit,M5,5 AI agents,5.5,Agents as users,Watch,Episode,Agents as users,"Deck v5, 78 slides. No class recording listed",To create,4,4 Module 5 and capstone
+u5-5-page,unit,M5,5 AI agents,5.5,Agents as users,Explore,Page,Agents as users,From deck v5 and lecture notes,To create,4,4 Module 5 and capstone
+u5-5-checks,unit,M5,5 AI agents,5.5,Agents as users,Explore,Check questions,Agents as users,Write 1 to 3 questions per unit,To create,4,4 Module 5 and capstone
+u5-5-mastery,unit,M5,5 AI agents,5.5,Agents as users,Master,Mastery bank,Agents as users,Write about 25 questions per unit,To create,4,4 Module 5 and capstone
+u6-1-episode,unit,M6,6 Capstone,6.1,The capstone,Watch,Episode,The capstone,"Final project deck, 11 slides. WS25/26 headers",To create,4,4 Module 5 and capstone
+u6-1-page,unit,M6,6 Capstone,6.1,The capstone,Explore,Page,The capstone,From the final project deck and templates,To create,4,4 Module 5 and capstone
+m1-interactives,other,M1,1 Foundations of GenAI,,,Explore,Interactives,"10 interactives: neuron, training, attention, diffusion, tokenizer and others",Built in the Module 1 prototype. Move into the unit pages,Adapt,1,"1 Open course, Modules 1 and 2"
+m1-aizoo-solo,other,M1,1 Foundations of GenAI,,,Explore,Interactives,"AI Zoo card sort, solo mode",Classroom game exists (Next.js). Needs a solo mode and hosting,Adapt,1,"1 Open course, Modules 1 and 2"
+m2-interactives,other,M2,2 Prompt engineering,,,Explore,Interactives,"TACO builder, shot comparison, technique chooser",Examples exist in the deck,To create,1,"1 Open course, Modules 1 and 2"
+m3-interactives,other,M3,3 GenAI for UX,,,Explore,Interactives,Clickable UX process map,Overview map exists in the deck,To create,3,"3 Modules 3 and 4, sprint"
+m3-templates,other,M3,3 GenAI for UX,,,Explore,Interactives,9 prompt templates as fill-in prompt builders,Templates exist as PDF and DOCX with WS25 headers,Adapt,3,"3 Modules 3 and 4, sprint"
+m4-interactives,other,M4,4 Vibe coding,,,Explore,Interactives,"Context window visualizer, mode flow, tool chooser",Metaphor and tool map exist in the deck,To create,3,"3 Modules 3 and 4, sprint"
+m5-interactives,other,M5,5 AI agents,,,Explore,Interactives,"Agent loop, trace find-the-failures, pattern cards",Trace case and pattern cards exist in slides and student pack,To create,4,4 Module 5 and capstone
+m1-assign,other,M1,1 Foundations of GenAI,,,Master,Assignment,AI Elevator Pitch (required),Moodle template exists,Adapt,2,"2 Master, Modules 1 and 2"
+m1-task-tokens,other,M1,1 Foundations of GenAI,,,Master,Assignment,Learning Tokens (optional),Moodle template exists,Adapt,2,"2 Master, Modules 1 and 2"
+m1-task-finetuner,other,M1,1 Foundations of GenAI,,,Master,Assignment,LLM Fine-tuner (optional),Moodle template exists,Adapt,2,"2 Master, Modules 1 and 2"
+m2-assign,other,M2,2 Prompt engineering,,,Master,Assignment,Prompt portfolio: 3 of the 8 tasks (required),8 tasks exist. Task 2 has a sample solution with rubric,Adapt,2,"2 Master, Modules 1 and 2"
+m2-taco-app,other,M2,2 Prompt engineering,,,Master,Assignment,TACO practice with the 50 scenarios,Web app runs on Replit. Scenario database exists,Adapt,2,"2 Master, Modules 1 and 2"
+m3-assign,other,M3,3 GenAI for UX,,,Master,Assignment,Concept brief and prototype (required),Two team exercises exist. Rework for solo learners,Adapt,3,"3 Modules 3 and 4, sprint"
+m4-assign,other,M4,4 Vibe coding,,,Master,Assignment,PRD and first build with tagged checkpoints (required),"PRD template, starter repos, handout and scorecard exist",Adapt,3,"3 Modules 3 and 4, sprint"
+m4-kit,other,M4,4 Vibe coding,,,Master,Assignment,"Walkthrough kit: PRD, prompt cards, handout",Complete in Templates/Part2_GreenAI_Tool_Walkthrough,Ready,3,"3 Modules 3 and 4, sprint"
+s-assign,other,S,4.5 Sprint,,,Master,Assignment,Solo sprint with milestones (required),"Guide and milestones exist. WS25/26 headers, built for a class",Adapt,3,"3 Modules 3 and 4, sprint"
+m5-assign,other,M5,5 AI agents,,,Master,Assignment,"Skill lab, Bronze tier (required)",Lab brief and 100-point rubric exist. Two versions differ,Adapt,4,4 Module 5 and capstone
+m5-pack,other,M5,5 AI agents,,,Master,Assignment,Student pack: handouts and pattern cards,Pack of 25 Nov differs from deck v5,Adapt,4,4 Module 5 and capstone
+m6-assign,other,M6,6 Capstone,,,Master,Assignment,"Capstone brief, rubric and report template",Deck and templates exist with WS25/26 headers,Adapt,4,4 Module 5 and capstone
+pv-vaswani-2017,other,M1,1 Foundations of GenAI,,,Watch,Paper video,"Paper video: Vaswani 2017, Attention",PaperFlow video with slides and storyline,Ready,1,"1 Open course, Modules 1 and 2"
+pv-ho-2020,other,M1,1 Foundations of GenAI,,,Watch,Paper video,"Paper video: Ho 2020, Diffusion",PaperFlow video with slides and storyline,Ready,1,"1 Open course, Modules 1 and 2"
+pv-ouyang-2022,other,M1,1 Foundations of GenAI,,,Watch,Paper video,"Paper video: Ouyang 2022, RLHF",PaperFlow video with slides and storyline,Ready,1,"1 Open course, Modules 1 and 2"
+pv-kalai-2025,other,M1,1 Foundations of GenAI,,,Watch,Paper video,"Paper video: Kalai 2025, Why LLMs hallucinate",PaperFlow video with slides and storyline,Ready,1,"1 Open course, Modules 1 and 2"
+pv-wei-2022,other,M2,2 Prompt engineering,,,Watch,Paper video,"Paper video: Wei 2022, Chain of Thought",PaperFlow video with slides and storyline,Ready,1,"1 Open course, Modules 1 and 2"
+pv-yao-2023-tot,other,M2,2 Prompt engineering,,,Watch,Paper video,"Paper video: Yao 2023, Tree of Thoughts",PaperFlow video with slides and storyline,Ready,1,"1 Open course, Modules 1 and 2"
+pv-suzgun-2024,other,M2,2 Prompt engineering,,,Watch,Paper video,"Paper video: Suzgun 2024, Meta-prompting",PaperFlow video with slides and storyline,Ready,1,"1 Open course, Modules 1 and 2"
+pv-zhou-2023,other,M2,2 Prompt engineering,,,Watch,Paper video,"Paper video: Zhou 2023, Automatic Prompt Engineer",PaperFlow video with slides and storyline,Ready,1,"1 Open course, Modules 1 and 2"
+pv-yao-2023-react,other,M5,5 AI agents,,,Watch,Paper video,"Paper video: Yao 2023, ReAct",PaperFlow video with slides and storyline,Ready,4,4 Module 5 and capstone
+tut-git,other,M4,4 Vibe coding,,,Watch,Tutorial video,Tutorial: Git and GitHub for UXD vibecoders,"About 20 minutes, with captions",Ready,3,"3 Modules 3 and 4, sprint"
+tut-agents-md,other,M4,4 Vibe coding,,,Watch,Tutorial video,Tutorial: AGENTS.md,"About 19 minutes, with captions",Ready,3,"3 Modules 3 and 4, sprint"
+tut-design-md,other,M4,4 Vibe coding,,,Watch,Tutorial video,Tutorial: DESIGN.md,"About 13 minutes, with captions",Ready,3,"3 Modules 3 and 4, sprint"
+tut-skills,other,M5,5 AI agents,,,Watch,Tutorial video,Tutorial: Agent Skills,About 25 minutes,Ready,4,4 Module 5 and capstone
+tv-lovable,other,M4,4 Vibe coding,,,Watch,Tool video,Tool walkthrough: Lovable,Demo script in the instructor guide. Class session is recorded,Adapt,3,"3 Modules 3 and 4, sprint"
+tv-replit,other,M4,4 Vibe coding,,,Watch,Tool video,Tool walkthrough: Replit,Demo script in the instructor guide. Class session is recorded,Adapt,3,"3 Modules 3 and 4, sprint"
+tv-deepsite,other,M4,4 Vibe coding,,,Watch,Tool video,Tool walkthrough: DeepSite,Demo script in the instructor guide. Class session is recorded,Adapt,3,"3 Modules 3 and 4, sprint"
+tv-cursor,other,M4,4 Vibe coding,,,Watch,Tool video,Tool walkthrough: Cursor,Demo script in the instructor guide. Class session is recorded,Adapt,3,"3 Modules 3 and 4, sprint"
+tv-antigravity,other,M4,4 Vibe coding,,,Watch,Tool video,Tool walkthrough: Antigravity,Demo script in the instructor guide. Class session is recorded,Adapt,3,"3 Modules 3 and 4, sprint"
+tv-codex,other,M4,4 Vibe coding,,,Watch,Tool video,Tool walkthrough: Codex,Demo script in the instructor guide. Class session is recorded,Adapt,3,"3 Modules 3 and 4, sprint"
+tv-claude-code,other,M4,4 Vibe coding,,,Watch,Tool video,Tool walkthrough: Claude Code,Demo script in the instructor guide. Class session is recorded,Adapt,3,"3 Modules 3 and 4, sprint"
+m3-demos,other,M3,3 GenAI for UX,,,Watch,Tool video,"9 short screen demos, one per prompt template",Nothing recorded yet,To create,3,"3 Modules 3 and 4, sprint"
+c-intro,other,C,Course-wide,,,Watch,Episode,Course intro: why UX designers should vibecode,"Kick-off deck, 21 slides. Motivation slides are reusable",To create,1,"1 Open course, Modules 1 and 2"
+t-toolkit,other,C,Course-wide,,,Tools,Tool,"UXD AI Toolkit: 23 skills, navigator, guide","Public on GitHub, v0.2.0",Ready,3,"3 Modules 3 and 4, sprint"
+t-starters,other,M4,4 Vibe coding,,,Tools,Tool,Starter repos,Public on GitHub,Ready,3,"3 Modules 3 and 4, sprint"
+t-prd-copilot,other,M4,4 Vibe coding,,,Tools,Tool,PRD Co-Pilot plugin,Exists. Runs in the learner's own AI tool,Ready,3,"3 Modules 3 and 4, sprint"
+t-paper-refs,other,M5,5 AI agents,,,Tools,Tool,paper-refs MCP server,"Live on Render, free tier",Ready,4,4 Module 5 and capstone
+t-uxie,other,C,Course-wide,,,Tools,Tool,"UXie, the Socratic tutor",Runs at uxie.hcis.ai with a course code. Needs the pass gate,Adapt,2,"2 Master, Modules 1 and 2"
+t-portal,other,S,4.5 Sprint,,,Tools,Tool,Hackathon Portal,Runs on Vercel. Needs a solo mode and a refresh,Adapt,3,"3 Modules 3 and 4, sprint"
+t-workbench,other,C,Course-wide,,,Tools,Tool,Prompt workbench,Not built,To create,2,"2 Master, Modules 1 and 2"
+t-feedback,other,C,Course-wide,,,Tools,Tool,AI feedback on assignments,Not built,To create,2,"2 Master, Modules 1 and 2"
+t-gateway,other,C,Course-wide,,,Tools,Tool,Model gateway with usage cap,Not built,To create,2,"2 Master, Modules 1 and 2"
+c-gallery-earlier,other,C,Course-wide,,,Explore,Gallery,Gallery: projects of earlier cohorts,Video presentations exist. Needs each student's consent,Adapt,1,"1 Open course, Modules 1 and 2"
+c-gallery-ws2627,other,C,Course-wide,,,Explore,Gallery,Gallery: WS26/27 final projects,Due on 24 January 2027,To create,4,4 Module 5 and capstone
+c-surveys,other,C,Course-wide,,,Master,Survey,"Pre, mid and post surveys",Instruments exist. Need online consent text,Adapt,2,"2 Master, Modules 1 and 2"
+c-cert-text,other,C,Course-wide,,,Master,Certificate,Certificate wording and certificate page text,Draft in the build plan,Adapt,5,5 Certificate and payments
+c-legal,other,C,Course-wide,,,Explore,Legal text,"Impressum, privacy notice, terms, consent forms",Nothing written yet,To create,0,0 Foundation
