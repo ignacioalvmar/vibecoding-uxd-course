@@ -1,0 +1,95 @@
+/* Vibecoding for UX Designers — generated from tokens.json */
+:root, [data-theme="light"] {
+  --paper: #f4f5f2;
+  --paper-raised: #ffffff;
+  --paper-sunk: #e9ebe6;
+  --ink: #18191b;
+  --ink-muted: #52565b;
+  --rule: #d5d8d2;
+  --rule-strong: #7f847e;
+  --marker: #ffd100;
+  --on-marker: #18191b;
+  --touch: #2340b0;
+  --touch-soft: #e4e9f8;
+  --on-touch: #ffffff;
+  --focus: #2340b0;
+  --machine: #3e4652;
+  --machine-ground: #eceef1;
+  --ok: #006b86;
+  --ok-soft: #ddeff4;
+  --error: #b8361a;
+  --error-soft: #fbe6df;
+  --review: #7a5a00;
+  --review-soft: #f6edcf;
+  --revoked: #7d1d2a;
+  --revoked-soft: #f5e1e4;
+  --seal: #1f5e3b;
+  --seal-soft: #e3efe6;
+  --on-seal: #ffffff;
+  --shadow-lift: 0 1px 0 #18191b, 0 2px 6px rgba(24,25,27,0.14);
+}
+[data-theme="dark"] {
+  --paper: #17181a;
+  --paper-raised: #202225;
+  --paper-sunk: #111214;
+  --ink: #ecedea;
+  --ink-muted: #a9aea9;
+  --rule: #34373b;
+  --rule-strong: #7a8087;
+  --marker: #ffd84d;
+  --on-marker: #18191b;
+  --touch: #93a9ff;
+  --touch-soft: #232b4a;
+  --on-touch: #0e1330;
+  --focus: #93a9ff;
+  --machine: #b9c0ca;
+  --machine-ground: #1c2026;
+  --ok: #62c6de;
+  --ok-soft: #0f2e36;
+  --error: #ff8f72;
+  --error-soft: #3a1c15;
+  --review: #e6c35c;
+  --review-soft: #33290e;
+  --revoked: #ff98a6;
+  --revoked-soft: #3a1820;
+  --seal: #7fcd9b;
+  --seal-soft: #16301f;
+  --on-seal: #0b1f12;
+  --shadow-lift: 0 1px 0 #000000, 0 2px 8px rgba(0,0,0,0.5);
+}
+:root {
+  --space-1: 4px;
+  --space-2: 8px;
+  --space-3: 12px;
+  --space-4: 16px;
+  --space-5: 24px;
+  --space-6: 32px;
+  --space-7: 48px;
+  --space-8: 64px;
+  --space-9: 96px;
+  --radius-0: 0px;
+  --radius-sm: 2px;
+  --radius-md: 4px;
+  --radius-pill: 999px;
+  --measure: 40rem;
+  --page-max: 76rem;
+  --deck-ratio: 16 / 9;
+  --hairline: 1px;
+  --font-sans: "Schibsted Grotesk", "Helvetica Neue", Arial, sans-serif;
+  --font-serif: "Literata", Georgia, "Times New Roman", serif;
+  --font-mono: "Spline Sans Mono", ui-monospace, Menlo, monospace;
+}
+.display { font-family: var(--font-sans); font-size: 56px; line-height: 60px; font-weight: 650; letter-spacing: -0.02em; }
+.deck-title { font-family: var(--font-sans); font-size: 40px; line-height: 46px; font-weight: 650; letter-spacing: -0.015em; }
+.h1 { font-family: var(--font-sans); font-size: 32px; line-height: 38px; font-weight: 650; letter-spacing: -0.01em; }
+.h2 { font-family: var(--font-sans); font-size: 24px; line-height: 30px; font-weight: 600; }
+.h3 { font-family: var(--font-sans); font-size: 19px; line-height: 26px; font-weight: 600; }
+.prose { font-family: var(--font-serif); font-size: 18px; line-height: 30px; font-weight: 400; }
+.prose-deck { font-family: var(--font-serif); font-size: 22px; line-height: 34px; font-weight: 400; }
+.prose-sm { font-family: var(--font-serif); font-size: 16px; line-height: 26px; font-weight: 400; }
+.caption { font-family: var(--font-serif); font-size: 14px; line-height: 20px; font-weight: 400; font-style: italic; }
+.ui { font-family: var(--font-sans); font-size: 15px; line-height: 22px; font-weight: 500; }
+.ui-sm { font-family: var(--font-sans); font-size: 13px; line-height: 18px; font-weight: 500; }
+.code { font-family: var(--font-mono); font-size: 15px; line-height: 24px; font-weight: 400; }
+.code-inline { font-family: var(--font-mono); font-size: 0.88em; line-height: 1; font-weight: 400; }
+.label { font-family: var(--font-mono); font-size: 11px; line-height: 16px; font-weight: 500; letter-spacing: 0.08em; }

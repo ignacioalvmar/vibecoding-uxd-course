@@ -1,0 +1,15 @@
+<!-- @dsCard group="Reading" height=330 -->
+<!doctype html>
+<html lang="en">
+<head><meta charset="utf-8"><title>CodeBlock</title></head>
+<body>
+<div id="root" class="vc-root vc-pad"></div>
+<script>
+var V = window.VCUX, h = React.createElement;
+ReactDOM.createRoot(document.getElementById('root')).render(h('div', {className:'vc-stack', style:{maxWidth:640}},
+  h('p', {className:'vc-prose', style:{fontSize:16, lineHeight:'26px'}}, 'Inline: call ', h('code',{className:'vc-code-inline'},'fetch()'), ' and then ask the model ', h('span',{className:'vc-prompt-inline'},'make the header sticky'), '.'),
+  h(V.CodeBlock, {kind:'prompt', label:'Role prompt'}, 'You are a senior UX writer. Rewrite the error message for ', h('span',{className:'vc-slot'},'{audience}'), ' in under 12 words.'),
+  h(V.CodeBlock, {lang:'JavaScript'}, 'const tokens = tokenize("unbelievable");\nconsole.log(tokens.length); // 3')));
+</script>
+</body>
+</html>

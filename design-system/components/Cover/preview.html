@@ -1,0 +1,49 @@
+<!-- @dsCard height=320 -->
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Vibecoding for UX Designers</title>
+<style>
+  html, body { margin:0; height:100%; }
+  body { background:var(--paper); color:var(--ink); font-family:var(--font-sans); overflow:hidden; }
+  .cover { position:relative; width:960px; height:320px; overflow:hidden; }
+  .band { position:absolute; top:0; left:0; width:960px; height:112px; }
+  .marker { fill:var(--marker); }
+  .ink { fill:var(--ink); }
+  .touch { fill:var(--touch); }
+  .tint { fill:var(--touch-soft); }
+  .seal { fill:var(--seal); }
+  .sq { rx:var(--radius-sm); }
+  .hair { stroke:var(--rule-strong); stroke-width:var(--hairline); }
+  .words { position:absolute; left:var(--space-6); right:var(--space-6); bottom:var(--space-6); max-width:900px; }
+  .name { margin:0; font-size:64px; line-height:.95; font-weight:650; letter-spacing:-.025em; color:var(--ink); }
+  .tag { margin:var(--space-3) 0 0 2px; font-size:14px; line-height:20px; color:var(--ink-muted); font-family:var(--font-serif); }
+</style>
+</head>
+<body>
+<div class="cover">
+<svg class="band" viewBox="0 0 960 112" width="960" height="112" aria-hidden="true">
+<!--
+  blocks      marker 240x80 bled off the top-left (the THI yellow tab, the identity) / touch-soft 208x64 / ink 160x48 / touch 64x96 bled off the top / seal 32x16 once (paid only ever gets a little)
+  arrangement a strip of unequal bands hanging from the top edge like notebook divider tabs, bottoms staggered on the space-2 grid
+  pattern     a few hairline rules: the column rules of the THI slide grid at 240, 480, 720 plus one baseline at 112, from "borders, not shadows" and the lab-notebook page
+  scales      sides in space-2 multiples; gaps space-4; rules rule-strong at hairline; corners radius-sm
+-->
+<rect class="marker sq" x="32" y="-8" width="208" height="88" rx="2"/>
+<rect class="tint sq" x="256" y="16" width="208" height="64" rx="2"/>
+<rect class="ink sq" x="496" y="32" width="160" height="48" rx="2"/>
+<rect class="touch sq" x="672" y="-8" width="64" height="104" rx="2"/>
+<rect class="seal sq" x="896" y="64" width="32" height="16" rx="2"/>
+<line class="hair" x1="240" y1="0" x2="240" y2="112"/>
+<line class="hair" x1="480" y1="0" x2="480" y2="112"/>
+<line class="hair" x1="720" y1="0" x2="720" y2="112"/>
+<line class="hair" x1="0" y1="111.5" x2="960" y2="111.5"/>
+</svg>
+<div class="words">
+<h1 class="name">Vibecoding for<br>UX Designers</h1>
+<p class="tag">A designer's lab notebook for building with generative AI.</p>
+</div>
+</div>
+</body>
+</html>

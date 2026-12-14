@@ -1,0 +1,9 @@
+<!-- @dsCard group="Foundations" height=96 -->
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><title>Icon</title></head>
+<body><div id="root" class="vc-root vc-pad"></div>
+<script>
+var V = window.VCUX, h = React.createElement;
+var names = ['play','scroll','deck','master','hand','terminal','check','cross','clock','revoked','copy','reset','arrow','quote','seal','key','heart'];
+ReactDOM.createRoot(document.getElementById('root')).render(h('div',{className:'vc-row',style:{gap:20}}, names.map(function(n){ return h('span',{key:n,style:{display:'grid',justifyItems:'center',gap:6,width:56}}, h(V.Icon,{name:n,size:24}), h('span',{className:'vc-label',style:{letterSpacing:'.04em',textTransform:'none'}},n)); })));
+</script></body></html>

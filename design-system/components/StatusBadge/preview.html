@@ -1,0 +1,12 @@
+<!-- @dsCard group="Feedback" height=64 -->
+<!doctype html>
+<html lang="en">
+<head><meta charset="utf-8"><title>StatusBadge</title></head>
+<body>
+<div id="root" class="vc-root vc-pad"></div>
+<script>
+var V = window.VCUX, h = React.createElement;
+ReactDOM.createRoot(document.getElementById('root')).render(h('div',{className:'vc-row'}, h(V.StatusBadge,{status:'correct'}), h(V.StatusBadge,{status:'incorrect'}), h(V.StatusBadge,{status:'passed'}), h(V.StatusBadge,{status:'review'}), h(V.StatusBadge,{status:'revoked'})));
+</script>
+</body>
+</html>

@@ -1,0 +1,15 @@
+<!-- @dsCard group="Reading" height=250 -->
+<!doctype html>
+<html lang="en">
+<head><meta charset="utf-8"><title>ModelOutput</title></head>
+<body>
+<div id="root" class="vc-root vc-pad"></div>
+<script>
+var V = window.VCUX, h = React.createElement;
+ReactDOM.createRoot(document.getElementById('root')).render(h('div', {className:'vc-stack', style:{maxWidth:640}},
+  h(V.CodeBlock, {kind:'prompt'}, 'Name three risks of autonomous agents in one line each.'),
+  h(V.ModelOutput, {model:'gpt-4o', date:'run 2026-10-12', note:'Sample output, not edited. Point 3 is a hallucination: check it in Step 6.'},
+    '1. They can take irreversible actions.\n2. Errors compound across steps.\n3. They are banned under the EU AI Act.')));
+</script>
+</body>
+</html>
