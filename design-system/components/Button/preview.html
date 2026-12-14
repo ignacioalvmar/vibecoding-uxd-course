@@ -1,0 +1,12 @@
+<!-- @dsCard group="Actions" height=72 -->
+<!doctype html>
+<html lang="en">
+<head><meta charset="utf-8"><title>Button</title></head>
+<body>
+<div id="root" class="vc-root vc-pad"></div>
+<script>
+var V = window.VCUX, h = React.createElement;
+ReactDOM.createRoot(document.getElementById('root')).render(h('div',{className:'vc-row'}, h(V.Button,{variant:'primary',iconAfter:'arrow'},'Next step'), h(V.Button,null,'Open as deck'), h(V.Button,{variant:'quiet',icon:'reset'},'Reset'), h(V.Button,{variant:'seal',icon:'seal'},'Get the certificate')));
+</script>
+</body>
+</html>

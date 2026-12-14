@@ -67,8 +67,8 @@ Items marked **DECISION** are open. Build with the default and record the choice
 | Forum | Default | GitHub Discussions on this repository |
 | Explore format | **DECISION** | One source, two views (scroll and deck). Fall back to scroll only |
 | Unit split | **DECISION** | 27 units as listed in the course inventory |
-| Styling | **DECISION** | Tailwind CSS, with all tokens defined as CSS variables from `DESIGN.md` |
-| Package manager | **DECISION** | pnpm |
+| Styling | Fixed | The course design system in `design-system/`: tokens as CSS variables and `vc-*` component classes. No Tailwind |
+| Package manager | Fixed | npm |
 | Code license | **DECISION** | An open license for the source code. Not chosen |
 | Payment provider | **DECISION** | A merchant of record. Not chosen. Payments stay off until Phase 5 |
 | Model provider | **DECISION** | Behind a gateway. One small, low-cost model as default |
@@ -104,4 +104,4 @@ Email service: sign-in links, receipts, certificate notices
 
 ## 4. Where the rest lives
 
-Content model, routes, components, data model, phases and acceptance checks are in `docs/TECHNICAL_PLAN.md` (sections 4 to 20). The working agreement for coding agents is in `AGENTS.md`. The look of the course is in `DESIGN.md`, supplied by the author.
+Content model, routes, components, data model, phases and acceptance checks are in `docs/TECHNICAL_PLAN.md` (sections 4 to 20). The working agreement for coding agents is in `AGENTS.md`. The look of the course is in `design-system/README.md`, exported from the course design system. Changes to the plan are recorded in `docs/DECISIONS.md`.

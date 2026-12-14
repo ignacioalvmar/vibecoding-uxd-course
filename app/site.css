@@ -1,0 +1,18 @@
+/* Site chrome only. Every value comes from design-system/tokens.css; do not add hex colors here. */
+.site-head { display: flex; align-items: center; justify-content: space-between; gap: var(--space-4); max-width: var(--page-max); margin: 0 auto; padding: var(--space-4) var(--space-5); border-bottom: 1px solid var(--rule); }
+.site-brand { display: flex; align-items: center; gap: var(--space-3); text-decoration: none; color: var(--ink); font: 650 17px/22px var(--font-sans); letter-spacing: -0.01em; }
+.site-brand::before { content: ""; width: 24px; height: 12px; background: var(--marker); }
+.site-nav { display: flex; gap: var(--space-5); align-items: center; }
+.site-nav a { color: var(--ink); text-decoration: none; font: 500 15px/22px var(--font-sans); }
+.site-nav a:hover { color: var(--touch); }
+.site-main { max-width: var(--page-max); margin: 0 auto; padding: var(--space-7) var(--space-5) var(--space-9); }
+.site-foot { max-width: var(--page-max); margin: 0 auto; padding: var(--space-5); border-top: 1px solid var(--rule); color: var(--ink-muted); font: 500 13px/18px var(--font-sans); display: flex; justify-content: space-between; flex-wrap: wrap; gap: var(--space-3); }
+.site-foot a { color: var(--ink-muted); }
+.skip { position: absolute; left: -9999px; }
+.skip:focus { left: var(--space-4); top: var(--space-4); background: var(--paper-raised); padding: var(--space-2) var(--space-3); outline: 2px solid var(--focus); z-index: 10; }
+a { color: var(--touch); }
+a:focus-visible { outline: 2px solid var(--focus); outline-offset: 2px; }
+.h1 { font: 650 32px/38px var(--font-sans); letter-spacing: -0.01em; margin: 0 0 var(--space-3); }
+.display { font: 650 56px/60px var(--font-sans); letter-spacing: -0.02em; margin: 0 0 var(--space-4); max-width: 18ch; }
+.unit-list { display: grid; gap: var(--space-4); grid-template-columns: repeat(auto-fill, minmax(420px, 1fr)); margin: var(--space-6) 0; }
+@media (max-width: 720px) { .display { font-size: 40px; line-height: 44px; } .unit-list { grid-template-columns: 1fr; } .vc-step { padding: var(--space-6) var(--space-4); } }

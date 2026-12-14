@@ -1,0 +1,5 @@
+---
+description: Course working agreement and design system rules
+alwaysApply: true
+---
+Follow AGENTS.md in the repository root. Read design-system/README.md before building UI, use only tokens from design-system/tokens.css, and use the components in components/vc/.

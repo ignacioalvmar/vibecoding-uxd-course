@@ -1,0 +1,15 @@
+<!-- @dsCard group="Feedback" height=330 -->
+<!doctype html>
+<html lang="en">
+<head><meta charset="utf-8"><title>CheckQuestion</title></head>
+<body>
+<div id="root" class="vc-root vc-pad"></div>
+<script>
+var V = window.VCUX, h = React.createElement;
+ReactDOM.createRoot(document.getElementById('root')).render(h(V.CheckQuestion,{question:'Why does "unbelievable" cost three tokens?', options:[
+ {id:'a',text:'Because it has three syllables.',feedback:'Syllables are a human idea. The tokenizer splits by how often pieces appear in the training text.'},
+ {id:'b',text:'Because rare words are split into frequent pieces.',correct:true,feedback:'Right. Frequent chunks get their own token; a rarer word is built from them.'},
+ {id:'c',text:'Because the model reads letter by letter.',feedback:'Models never see single letters by default. That is why they struggle to count them.'}]}));
+</script>
+</body>
+</html>

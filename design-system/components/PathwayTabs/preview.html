@@ -1,0 +1,15 @@
+<!-- @dsCard group="Unit" height=150 -->
+<!doctype html>
+<html lang="en">
+<head><meta charset="utf-8"><title>PathwayTabs</title></head>
+<body>
+<div id="root" class="vc-root vc-pad"></div>
+<script>
+var V = window.VCUX, h = React.createElement;
+ReactDOM.createRoot(document.getElementById('root')).render(h('div', null,
+  h('div', {className:'vc-label', style:{marginBottom:6}}, 'Unit 03'),
+  h('div', {style:{font:'600 24px/30px var(--font-sans)', marginBottom:16}}, 'How a model reads'),
+  h(V.PathwayTabs, {defaultActive:'explore', meta:{watch:'18 min, 6 chapters', explore:'14 steps', master:'2 checks, 1 task'}})));
+</script>
+</body>
+</html>

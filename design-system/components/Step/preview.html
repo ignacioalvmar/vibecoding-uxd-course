@@ -1,0 +1,22 @@
+<!-- @dsCard group="Unit" height=560 -->
+<!doctype html>
+<html lang="en">
+<head><meta charset="utf-8"><title>Step</title></head>
+<body>
+<div id="root" class="vc-root vc-pad"></div>
+<script>
+var V = window.VCUX, h = React.createElement;
+var fig = h(V.InteractiveFrame, {title:'Tokenizer', onReset:function(){}, caption:'Type a word and watch where the model cuts it.'},
+  h('div', {className:'vc-row', style:{fontFamily:'var(--font-mono)', fontSize:15}},
+    ['un','believ','able'].map(function(t,i){ return h('span', {key:i, style:{background:'var(--paper-raised)', border:'1px solid var(--rule-strong)', padding:'4px 10px', borderRadius:2}}, t, h('sub', {style:{color:'var(--ink-muted)', marginLeft:6, fontSize:11}}, [403, 11204, 481][i])); })));
+function body(){ return [h('p',{key:1},'A model never sees letters. It sees ', h(V.Mark,null,'tokens'), ', chunks that a tokenizer cut from the text before training began.'), h('p',{key:2},'Common words stay whole. Rare words break into pieces, which is why ', h('code',{className:'vc-code-inline'},'unbelievable'), ' costs three tokens.')]; }
+var wrap = document.createElement('div');
+ReactDOM.createRoot(document.getElementById('root')).render(h('div', {className:'vc-stack', style:{gap:32}},
+  h('div', null, h('div',{className:'vc-label', style:{marginBottom:8}}, 'Scroll view'),
+    h(V.Step, {eyebrow:'Unit 03 / Step 4', title:'Tokens are not words', index:4, total:14, figure:fig}, body())),
+  h('div', null, h('div',{className:'vc-label', style:{marginBottom:8}}, 'Deck view, same step'),
+    h('div', {style:{width:640, height:360, overflow:'hidden'}},
+      h(V.Step, {mode:'deck', eyebrow:'Unit 03 / Step 4', title:'Tokens are not words', index:4, total:14, figure:fig, style:{width:1280, transform:'scale(.5)', transformOrigin:'0 0'}}, body())))));
+</script>
+</body>
+</html>

@@ -1,0 +1,14 @@
+<!-- @dsCard group="Course" height=190 -->
+<!doctype html>
+<html lang="en">
+<head><meta charset="utf-8"><title>PaidOffer</title></head>
+<body>
+<div id="root" class="vc-root vc-pad"></div>
+<script>
+var V = window.VCUX, h = React.createElement;
+ReactDOM.createRoot(document.getElementById('root')).render(h('div',{className:'vc-stack'},
+ h(V.PaidOffer,{kind:'certificate',title:'Signed certificate',price:'49 EUR',action:'Get the certificate'},'Complete the mastery checks and capstone, then receive a certificate anyone can verify.'),
+ h(V.PaidOffer,{kind:'donate',title:'Keep the course open',action:'Donate'},'Everything here is free. A donation pays for hosting and new units.')));
+</script>
+</body>
+</html>
